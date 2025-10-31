@@ -1,7 +1,6 @@
 <?php
 
+use App\Livewire\Bug;
 use Illuminate\Support\Facades\Route;
 
-Route::get('/', function () {
-    return view('welcome');
-})->name('home');
+Route::get('/', Bug::class)->name('home');
